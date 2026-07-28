@@ -1,0 +1,10 @@
+{
+  "description": "This responsive 'Coming Soon' landing page effectively captures user interest with a bold announcement and professional design, while providing social media links for engagement.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
