@@ -141,10 +141,10 @@ function EmailIcon() {
 
 const socials = [
   { label: "Discord", href: "https://discord.gg/yBh6xbqN", icon: <DiscordIcon />, hoverColor: "#5865f2" },
-  { label: "Twitter / X", href: "#", icon: <TwitterXIcon />, hoverColor: "#e7e9ea" },
-  { label: "LinkedIn", href: "#", icon: <LinkedInIcon />, hoverColor: "#0a66c2" },
-  { label: "Instagram", href: "#", icon: <InstagramIcon />, hoverColor: "#e1306c" },
-  { label: "Email", href: "mailto:nuwindalakshan@icloud.com", icon: <EmailIcon />, hoverColor: "#8b5cf6" },
+  { label: "Twitter / X", href: "https://x.com/nuwinda_lakshan", icon: <TwitterXIcon />, hoverColor: "#e7e9ea" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/nuwinda-lakshan-344a73214/", icon: <LinkedInIcon />, hoverColor: "#0a66c2" },
+  { label: "Instagram", href: "https://www.instagram.com/nuwinda_lakshan/", icon: <InstagramIcon />, hoverColor: "#e1306c" },
+  { label: "Email", href: "mailto:nuwindalakshan@icloud.com", icon: <EmailIcon />, hoverColor: "#0a66c2" },
 ];
 
 export default function App() {
