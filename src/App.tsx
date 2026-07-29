@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import profilePhoto from "@/imports/0f80fef7-2f1f-4ecb-8abb-d819f4d6f755.JPG";
+import { Analytics } from "@vercel/analytics/next"
 
 const services = ["UX / UI Design", "Web Build", "Personal Branding"];
 
