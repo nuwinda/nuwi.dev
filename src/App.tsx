@@ -131,12 +131,20 @@ function InstagramIcon() {
     </svg>
   );
 }
+function EmailIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+      <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+    </svg>
+  );
+}
 
 const socials = [
-  { label: "Discord", href: "#", icon: <DiscordIcon />, hoverColor: "#5865f2" },
+  { label: "Discord", href: "https://discord.gg/yBh6xbqN", icon: <DiscordIcon />, hoverColor: "#5865f2" },
   { label: "Twitter / X", href: "#", icon: <TwitterXIcon />, hoverColor: "#e7e9ea" },
   { label: "LinkedIn", href: "#", icon: <LinkedInIcon />, hoverColor: "#0a66c2" },
   { label: "Instagram", href: "#", icon: <InstagramIcon />, hoverColor: "#e1306c" },
+  { label: "Email", href: "mailto:nuwindalakshan@icloud.com", icon: <EmailIcon />, hoverColor: "#8b5cf6" },
 ];
 
 export default function App() {
