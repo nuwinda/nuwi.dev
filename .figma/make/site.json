@@ -1,0 +1,18 @@
+{
+  "title": "Nuwinda Lakshan — UX/UI Designer & Web Developer",
+  "description": "Nuwinda Lakshan is a UX/UI designer and web developer from Sri Lanka, crafting intuitive digital experiences, performant websites and personal brands.",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.svg"
+  },
+  "openGraph": {
+    "image": "https://nuwi.dev/og-image.png"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
