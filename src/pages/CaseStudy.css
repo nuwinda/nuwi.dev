@@ -54,6 +54,13 @@
 .np-wide img { width: 100%; border: 1px solid rgba(139, 92, 246, 0.2); border-radius: 14px; }
 .np-scroll { overflow-x: auto; }
 
+.np .status-badge { margin-top: 20px; }
+.np-phones { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 20px; }
+.np-phones img { width: 100%; border-radius: 14px; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45); }
+.np-phones h3 { margin-top: 22px; }
+.np .np-phones figcaption { margin: 0; }
+.np-two a { color: #a78bfa; text-underline-offset: 4px; }
+
 .np-stack { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .np-stack li { padding: 8px 16px; font-size: 14px; color: #c4b5fd; background: rgba(139, 92, 246, 0.08); border: 1px solid rgba(139, 92, 246, 0.18); border-radius: 100px; }
 .np-cta { text-align: center; }
@@ -63,6 +70,7 @@
   .np-steps { grid-template-columns: minmax(0, 1fr); }
   .np-steps span { margin-bottom: 6px; }
   .np-three { grid-template-columns: minmax(0, 1fr); }
+  .np-phones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
   .np { padding-inline: 20px; }

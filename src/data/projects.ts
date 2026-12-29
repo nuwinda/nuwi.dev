@@ -8,7 +8,7 @@ export type Project = {
   year: string;
   /** Live website. When set, the card opens it instead of a case-study page. */
   url?: string;
-  /** Unfinished work, such as "Research". When set, the card shows a badge and does not link anywhere. */
+  /** Unfinished work, such as "Research". Shown as a badge. */
   status?: string;
   /** "flyers": two portrait images (flyers or phone screens) side by side. "devices": desktop screenshot, then phone screenshot. */
   layout: "flyers" | "devices";

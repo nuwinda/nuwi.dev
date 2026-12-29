@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import { usePageMeta } from "../usePageMeta";
-import "./NuwiPost.css";
+import "./CaseStudy.css";
 
 const img = (file: string) => `/projects/nuwipost/${file}`;
 
