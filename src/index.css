@@ -241,3 +241,16 @@ html.lenis, html.lenis body { height: auto; }
 @media (prefers-reduced-motion: reduce) {
   .greeting__wave, .greeting__caret { animation: none; }
 }
+
+/* Marks unfinished projects, such as "Research" */
+.status-badge {
+  display: inline-block;
+  font-family: "DM Sans", sans-serif;
+  padding: 3px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fcd34d;
+  background: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  border-radius: 100px;
+}
