@@ -13,11 +13,20 @@
   border-radius: 24px;
   transition: border-color 0.25s;
 }
-.project-card:hover { border-color: rgba(139, 92, 246, 0.45); }
+a.project-card:hover { border-color: rgba(139, 92, 246, 0.45); }
 .project-card:focus-visible { outline: 2px solid #a78bfa; outline-offset: 4px; }
 
-.project-card__meta { display: flex; gap: 14px; font-size: 13px; font-weight: 600; color: #a78bfa; }
+.project-card__meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; font-size: 13px; font-weight: 600; color: #a78bfa; }
 .project-card__meta span + span { color: #8a82ad; font-weight: 400; }
+.project-card__meta .project-card__status {
+  padding: 3px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fcd34d;
+  background: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  border-radius: 100px;
+}
 .project-card__title {
   margin: 12px 0 8px;
   font: 800 clamp(34px, 4.4vw, 52px) / 1.05 "Outfit", sans-serif;
