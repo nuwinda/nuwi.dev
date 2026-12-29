@@ -478,7 +478,7 @@ export default function Home() {
           alignItems: "center",
           gap: "6px",
           animation: "fadeSlideUp 1s cubic-bezier(.16,1,.3,1) 1.2s both",
-        }}>
+        }} className="hero-scroll">
           <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "10px", letterSpacing: "0.2em", color: "#6a6290", textTransform: "uppercase" }}>Scroll</span>
           <div style={{
             width: "1px", height: "40px",
@@ -847,6 +847,7 @@ export default function Home() {
           .hero-photo { margin-right: 48px; }
         }
         @media (max-width: 900px) {
+          .hero-scroll { display: none !important; }
           .hero-grid { grid-template-columns: 1fr !important; gap: 48px !important; text-align: center; }
           .hero-photo { order: -1; justify-self: center; width: fit-content; }
           .hero-photo img { width: 220px !important; height: 220px !important; }
