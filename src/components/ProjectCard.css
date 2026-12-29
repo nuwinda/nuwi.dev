@@ -39,7 +39,7 @@
 .project-card__more span { display: inline-block; transition: transform 0.25s; }
 .project-card:hover .project-card__more span { transform: translateX(5px); }
 
-.project-card__art { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+.project-card__art--flyers { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
 .project-card__art img {
   display: block;
   width: 100%;
@@ -47,7 +47,18 @@
   border-radius: 12px;
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
 }
-.project-card__art img + img { margin-top: 44px; }
+.project-card__art--flyers img + img { margin-top: 44px; }
+
+/* Phone screenshot overlaps the bottom-right corner of the desktop one */
+.project-card__art--devices { position: relative; padding: 0 5% 10% 0; }
+.project-card__art--devices img + img {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 21%;
+  border: 3px solid #17122a;
+  border-radius: 14px;
+}
 
 @media (max-width: 820px) {
   .project-card { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 28px 22px; }

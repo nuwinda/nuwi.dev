@@ -79,6 +79,7 @@ export default function Projects() {
             Interested in working together?
           </p>
           <Link to="/contact" style={{
+            display: "inline-block",
             fontFamily: "'DM Sans', sans-serif",
             fontSize: "14px",
             fontWeight: 600,

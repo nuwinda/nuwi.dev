@@ -263,7 +263,7 @@ export default function Services() {
           }}>
             Let's talk about your project — no pressure, no jargon.
           </p>
-          <Link to="/contact" style={{
+          <Link to="/contact" style={{ display: "inline-block",
             fontFamily: "'DM Sans', sans-serif",
             fontSize: "14px",
             fontWeight: 600,

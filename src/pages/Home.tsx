@@ -119,9 +119,9 @@ const marqueeItems = [
 ];
 
 const stats = [
-  { value: 3, suffix: "+", label: "Years Experience", detail: "Designing & building since 2021" },
-  { value: 40, suffix: "+", label: "Projects Delivered", detail: "Across design, dev & branding" },
-  { value: 20, suffix: "+", label: "Happy Clients", detail: "From Sri Lanka to globally" },
+  { value: 2, suffix: "+", label: "Years Experience", detail: "Designing & building for the web" },
+  { value: 5, suffix: "", label: "Projects Delivered", detail: "Across design, dev & branding" },
+  { value: 3, suffix: "", label: "Happy Clients", detail: "From Sri Lanka to globally" },
   { value: 100, suffix: "%", label: "Remote Ready", detail: "Working across time zones" },
 ];
 

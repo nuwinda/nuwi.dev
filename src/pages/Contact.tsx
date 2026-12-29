@@ -6,7 +6,7 @@ import { usePageMeta } from "../usePageMeta";
 const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID as string | undefined;
 const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID as string | undefined;
 const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY as string | undefined;
-const CONTACT_EMAIL = "hello@nuwi.dev";
+const CONTACT_EMAIL = "nuwindalakshan@icloud.com";
 
 function FacebookIcon() {
   return <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>;
@@ -64,6 +64,10 @@ export default function Contact() {
         {
           name: form.name,
           email: form.email,
+          // Names used by the "Contact Us" template in EmailJS
+          from_name: form.name,
+          from_email: form.email,
+          title: form.service || "New message",
           reply_to: form.email,
           service: form.service || "Not specified",
           message: form.message,
@@ -291,7 +295,7 @@ export default function Contact() {
                 letterSpacing: "-0.01em",
               }}>Contact Info</h2>
               {[
-                { icon: "✉", label: "Email", val: "hello@nuwi.dev" },
+                { icon: "✉", label: "Email", val: CONTACT_EMAIL },
                 { icon: "📍", label: "Location", val: "Sri Lanka — Remote Worldwide" },
                 { icon: "⏱", label: "Response", val: "Within 24 hours" },
               ].map(({ icon, label: l, val }) => (
