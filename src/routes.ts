@@ -4,6 +4,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Services from "./pages/Services";
 import Projects from "./pages/Projects";
+import NuwiPost from "./pages/NuwiPost";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
@@ -16,6 +17,7 @@ export const router = createBrowserRouter([
       { path: "about", Component: About },
       { path: "services", Component: Services },
       { path: "projects", Component: Projects },
+      { path: "projects/nuwipost", Component: NuwiPost },
       { path: "contact", Component: Contact },
       { path: "*", Component: NotFound },
     ],

@@ -1,6 +1,8 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { Link } from "react-router";
 import profilePhoto from "@/imports/0f80fef7-2f1f-4ecb-8abb-d819f4d6f755.JPG";
+import { projects } from "../data/projects";
+import { ProjectCard } from "../components/ProjectCard";
 import { usePageMeta } from "../usePageMeta";
 
 /* ─── Bilingual greeting (English ⇄ Sinhala) ──────────── */
@@ -145,12 +147,6 @@ const services = [
     tags: ["Brand Identity", "Logo", "Strategy"],
     color: "#6d28d9",
   },
-];
-
-const featured = [
-  { title: "FlowBoard", category: "UX / UI", year: "2025", color: "#8b5cf6" },
-  { title: "Studio Ark", category: "Branding", year: "2024", color: "#7c3aed" },
-  { title: "Pulse Health", category: "UX / UI", year: "2024", color: "#6d28d9" },
 ];
 
 /* ─── Sub-components ─────────────────────────────────────── */
@@ -724,53 +720,10 @@ export default function Home() {
             </div>
           </Reveal>
 
-          <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            {featured.map(({ title, category, year, color }, i) => (
-              <Reveal key={title} delay={i * 80}>
-                <Link to="/projects" style={{ textDecoration: "none" }}>
-                  <div
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "space-between",
-                      padding: "24px 28px",
-                      background: "rgba(139,92,246,0.03)",
-                      border: "1px solid rgba(139,92,246,0.08)",
-                      borderRadius: "16px",
-                      transition: "border-color 0.2s, background 0.2s",
-                      cursor: "pointer",
-                      gap: "16px",
-                    }}
-                    onMouseEnter={e => {
-                      (e.currentTarget as HTMLDivElement).style.borderColor = `${color}35`;
-                      (e.currentTarget as HTMLDivElement).style.background = `${color}08`;
-                    }}
-                    onMouseLeave={e => {
-                      (e.currentTarget as HTMLDivElement).style.borderColor = "rgba(139,92,246,0.08)";
-                      (e.currentTarget as HTMLDivElement).style.background = "rgba(139,92,246,0.03)";
-                    }}
-                  >
-                    <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
-                      <div style={{
-                        width: "44px", height: "44px", borderRadius: "12px",
-                        background: `${color}15`, border: `1px solid ${color}25`,
-                        display: "flex", alignItems: "center", justifyContent: "center",
-                        fontFamily: "'Outfit', sans-serif", fontSize: "18px", fontWeight: 800,
-                        color: color, flexShrink: 0,
-                      }}>
-                        {title[0]}
-                      </div>
-                      <div>
-                        <p style={{ fontFamily: "'Outfit', sans-serif", fontSize: "18px", fontWeight: 700, color: "#f0eeff", margin: "0 0 2px", letterSpacing: "-0.01em" }}>{title}</p>
-                        <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "12px", color: "#6a6290", margin: 0, letterSpacing: "0.05em" }}>{category}</p>
-                      </div>
-                    </div>
-                    <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
-                      <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "12px", color: "#6a6290" }}>{year}</span>
-                      <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="#8b5cf6" strokeWidth="1.5" strokeLinecap="round"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
-                    </div>
-                  </div>
-                </Link>
+          <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
+            {projects.slice(0, 3).map((p, i) => (
+              <Reveal key={p.slug} delay={i * 80}>
+                <ProjectCard project={p} headingLevel="h3" />
               </Reveal>
             ))}
           </div>
@@ -888,6 +841,10 @@ export default function Home() {
         @keyframes marquee {
           from { transform: translateX(0); }
           to { transform: translateX(-33.333%); }
+        }
+        /* Room for the floating badges, which hang up to 64px past the photo */
+        @media (min-width: 901px) and (max-width: 1260px) {
+          .hero-photo { margin-right: 48px; }
         }
         @media (max-width: 900px) {
           .hero-grid { grid-template-columns: 1fr !important; gap: 48px !important; text-align: center; }
