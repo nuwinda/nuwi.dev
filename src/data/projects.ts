@@ -8,7 +8,9 @@ export type Project = {
   year: string;
   /** Live website. When set, the card opens it instead of a case-study page. */
   url?: string;
-  /** "flyers": two portrait images side by side. "devices": desktop screenshot, then phone screenshot. */
+  /** Unfinished work, such as "Research". When set, the card shows a badge and does not link anywhere. */
+  status?: string;
+  /** "flyers": two portrait images (flyers or phone screens) side by side. "devices": desktop screenshot, then phone screenshot. */
   layout: "flyers" | "devices";
   images: { src: string; alt: string; width: number; height: number }[];
 };
@@ -42,6 +44,21 @@ export const projects: Project[] = [
     images: [
       { src: "/projects/sakshmina-dinushan/home-desktop.jpg", alt: "Home page on a computer: a wedding couple beside a vintage car, with the words Stories told in light", width: 1166, height: 734 },
       { src: "/projects/sakshmina-dinushan/work-mobile.jpg", alt: "Recent Work page on a phone, with album filters and a traditional wedding photo", width: 692, height: 1498 },
+    ],
+  },
+  {
+    slug: "horizon",
+    title: "Horizon",
+    tagline: "A calm habit tracker, with streaks that pause when life does",
+    category: "Mobile App",
+    tags: ["UX Research", "User Flows", "React Native", "Expo", "TypeScript"],
+    desc: "One missed day in a habit app can feel like failing. I'm researching why, and trying out kinder ideas in an early prototype: streaks you can pause, tiny steps that count in full, and a garden that never shrinks.",
+    year: "2026",
+    status: "Research",
+    layout: "flyers",
+    images: [
+      { src: "/projects/horizon/today.jpg", alt: "Horizon prototype, Today screen: a sunrise over green hills, a 27-day streak with a pause button, and an energy check-in", width: 720, height: 1558 },
+      { src: "/projects/horizon/garden.jpg", alt: "Horizon prototype, Progress screen: each habit shown as a growing plant in a garden", width: 720, height: 1558 },
     ],
   },
 ];
